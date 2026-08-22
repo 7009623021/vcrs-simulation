@@ -1,0 +1,34 @@
+============================================================
+  SBS CONCEALED CONDENSER — STEADY STATE RESULTS
+  T_amb=43.0°C | T_fz=-21.0°C | T_ff=3.0°C
+============================================================
+
+── Cycle ──────────────────────────────────────────────
+  P_cond        = 7.6991 bar
+  T_cond_sat    = 54.83 °C
+  P_evap        = 0.6657 bar
+  T_evap        = -22.00 °C
+  T_dis         = 142.67 °C
+  T_suction     = 51.09 °C
+  T_dryer_in    = 53.80 °C
+  T_dryer_out   = 14.92 °C
+  m_dot         = 1.9869 kg/h  (0.5519 g/s)
+  freq          = 47.48 Hz  (2849 rpm)
+
+── Condenser heat transfer ─────────────────────────────
+  Q_amb         = 225.90 W
+  Q_int_fz      = 32.92 W
+  Q_int_ff      = 30.74 W
+  Q_int_total   = 63.66 W
+  Q_cond_model  = 289.56 W
+  Q_cond_cycle  = 320.54 W
+  Balance gap   = 9.66 %
+
+── Cabinet + Performance ───────────────────────────────
+  Qt_total      = 162.76 W
+  Ref_cap       = 161.79 W
+  W_comp        = 94.32 W
+  COP           = 1.715
+  RTR           = 100.6 %
+  EC            = 68.32 kWh/month
+============================================================
